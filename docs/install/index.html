@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install a pack in Big Brain Notes</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fafafa; --fg: #1d1d22; --muted: #5b5b66; --card: #fff; --line: #d9d9e0; --accent: #5b3fd1; --accent-fg: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #15151a; --fg: #ececf1; --muted: #a0a0ad; --card: #1f1f26; --line: #33333d; --accent: #9b86ff; --accent-fg: #15151a; } }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 36rem; margin: 0 auto; }
+  h1 { font-size: 1.5rem; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 16px 0; }
+  .link { word-break: break-all; font-family: ui-monospace, monospace; font-size: .85rem; color: var(--muted); }
+  .button { display: block; text-align: center; padding: 16px; border-radius: 12px; background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+  button, input { font: inherit; }
+  button { padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+  input { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+  a { color: var(--accent); }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div id="broken" hidden>
+    <h1>This install link is broken.</h1>
+  </div>
+  <div id="ok" hidden>
+    <h1>Install a pack in Big Brain Notes</h1>
+    <div class="box">
+      <div>From <strong id="host"></strong></div>
+      <div class="link" id="full"></div>
+    </div>
+    <a class="button" id="open" href="#">Open in Big Brain Notes</a>
+    <div class="box">
+      <button type="button" id="copy">Copy link</button>
+      <input id="field" readonly hidden aria-label="The install link">
+      <span id="copied" hidden> Copied.</span>
+    </div>
+    <div class="box">
+      <strong>Didn't open?</strong>
+      <p>You need Big Brain Notes installed. If the button does nothing, open the app, choose Manage games, then Install from a link, and paste the link you copied.</p>
+      <p>Or <a id="download" href="#">download the file</a>, then drag it onto the app's window or pick it with Load new game.</p>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  var raw = new URLSearchParams(location.search).get('link');
+  var link = null;
+  if (raw && raw.length <= 2048) {
+    try {
+      var u = new URL(raw.trim());
+      if (u.protocol === 'https:' && u.hostname && !u.username && !u.password) link = raw.trim();
+    } catch (e) {}
+  }
+  if (!link) { document.getElementById('broken').hidden = false; return; }
+  document.getElementById('ok').hidden = false;
+  document.getElementById('host').textContent = new URL(link).host;
+  document.getElementById('full').textContent = link;
+  document.getElementById('open').href = 'bigbrainnotes://install?link=' + encodeURIComponent(link);
+  document.getElementById('download').href = link;
+  var field = document.getElementById('field');
+  field.value = link;
+  document.getElementById('copy').addEventListener('click', function () {
+    var done = function () { document.getElementById('copied').hidden = false; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(done, function () { field.hidden = false; field.select(); });
+    } else { field.hidden = false; field.select(); }
+  });
+})();
+</script>
+</body>
+</html>

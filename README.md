@@ -38,6 +38,19 @@ The app's update test reads `test/fixtures/smallSmashUpdate/` in `big_brain_note
 dart run smash/smallSmashFixture.dart ../big_brain_notes/test/fixtures/smallSmashUpdate
 ```
 
+## Install
+
+GitHub strips `bigbrainnotes:` links from rendered Markdown, so these go through a page on GitHub Pages that has the button.
+
+- [Install Smash Ultimate in Big Brain Notes](https://suopuwu.github.io/big_brain_notes_packs/install/?link=https%3A%2F%2Fgithub.com%2Fsuopuwu%2Fbig_brain_notes_packs%2Freleases%2Flatest%2Fdownload%2Fsmash-ultimate.update.json)
+- Or paste this into the app's Manage games, Install from a link: `https://github.com/suopuwu/big_brain_notes_packs/releases/latest/download/smash-ultimate.update.json`
+
+Any pack author can use the page: `install/?link=<encoded https link to an update file or zip>`.
+
+### Publishing
+
+Build, then upload `build/smash-ultimate.zip` and `build/smash-ultimate.update.json` to a release with exactly those names. Turn Pages on once, in Settings, Pages, `main` and `/docs`. Update the version shown in `docs/index.html` by hand at each release.
+
 ## Copyright and credits
 
 The Smash pack holds Nintendo's art and game data, so it carries takedown risk wherever it is hosted. It never goes in the app, and the zips never go in git. The pack's `credits` thank ssbwiki and Kuroganehammer, Ultimate Frame Data, and the old app's frame data sheet and its contributors. See `docs/smash.md`.

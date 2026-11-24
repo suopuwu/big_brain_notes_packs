@@ -804,6 +804,21 @@ Future<void> writeBundle(String output, List<BundleModule> modules) async {
   await zip.close();
 }
 
+/// Writes the update file beside the zip at [output]: the zip's name with
+/// `.update.json` in place of `.zip`. The app checks it by version without
+/// downloading the zip. `url` is relative, so it resolves against the link
+/// the app asked for. Returns the file's path.
+Future<String> writeUpdateFile(String output) async {
+  final base =
+      output.endsWith('.zip') ? output.substring(0, output.length - 4) : output;
+  final path = '$base.update.json';
+  final hash = (await sha256.bind(File(output).openRead()).first).toString();
+  File(path).writeAsStringSync(
+    '${const JsonEncoder.withIndent('  ').convert({'version': bundleVersion, 'formatVersion': 3, 'url': output.split(Platform.pathSeparator).last, 'sha256': hash})}\n',
+  );
+  return path;
+}
+
 final _notLetter = RegExp(r'[^a-z0-9]');
 
 /// A fighter's unit ID from its name in the frame data, which matches the
@@ -959,9 +974,10 @@ Future<void> main(List<String> args) async {
     hitboxes: hitboxes,
   );
   await writeBundle(output, modules);
+  final updateFile = await writeUpdateFile(output);
 
   stdout.writeln(
-    'Wrote $output: bundle $gameId $bundleVersion, '
+    'Wrote $output and $updateFile: bundle $gameId $bundleVersion, '
     '${(File(output).lengthSync() / 1024 / 1024).toStringAsFixed(1)} MB, '
     'with the modules '
     '${[for (final m in modules) '${m.manifest['id']} (${m.texts.length + m.files.length} files)'].join(', ')}',

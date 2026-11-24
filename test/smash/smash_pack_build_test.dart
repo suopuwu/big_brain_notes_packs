@@ -10,6 +10,7 @@ import 'package:big_brain_notes/data/packs/moduleBundle.dart';
 import 'package:big_brain_notes/data/model/PackManifest.dart';
 import 'package:big_brain_notes/data/model/ResolvedGame.dart';
 import 'package:big_brain_notes/data/model/resolveGame.dart';
+import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../big_brain_notes/tool/pack.dart';
@@ -849,6 +850,24 @@ void main() {
       expect(r.active.manifest.category('characters')!.pages.map((p) => p.id), [
         'notes',
       ]);
+    });
+
+    test('the update file is written beside the zip, naming it', () async {
+      final dir = Directory.systemTemp.createTempSync('bbn_smash_update');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final zip = await SmallSmash.build(
+        dir,
+      ).writeBundleZip('${dir.path}/smash-ultimate.zip');
+
+      final path = await writeUpdateFile(zip);
+
+      expect(path, '${dir.path}/smash-ultimate.update.json');
+      expect(jsonDecode(File(path).readAsStringSync()), {
+        'version': bundleVersion,
+        'formatVersion': 3,
+        'url': 'smash-ultimate.zip',
+        'sha256': sha256.convert(File(zip).readAsBytesSync()).toString(),
+      });
     });
 
     test('written small, checks as installing reads it, and matches the '
