@@ -1,0 +1,20 @@
+# Flutter's recommended lints, plus the strict settings the app's docs/plan.md asks for.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    file_names: ignore  # files are named after their class, in PascalCase
+    curly_braces_in_flow_control_structures: ignore  # one-line ifs are fine
+  exclude:
+    - build/**
+    - .smash_art/**
+    - .smash_hitboxes/**
+
+linter:
+  rules:
+    unawaited_futures: true
+    discarded_futures: true

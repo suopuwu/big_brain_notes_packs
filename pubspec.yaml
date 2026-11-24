@@ -1,0 +1,21 @@
+name: big_brain_notes_packs
+description: "Game packs for Big Brain Notes, built with the app's own pack code."
+publish_to: 'none'
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  big_brain_notes:
+    path: ../big_brain_notes
+  archive: ^4.6.0
+  crypto: ^3.0.8
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  json_schema: ^5.2.2

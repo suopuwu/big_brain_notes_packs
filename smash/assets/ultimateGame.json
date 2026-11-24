@@ -1,0 +1,811 @@
+{
+  "name": "Smash Ultimate",
+  "version": "13.0.3",
+  "hasPlayers": true,
+  "categories": {
+    "Characters": {
+      "Mario": {
+        "number": "01",
+        "weight": 98,
+        "run speed": 1.76,
+        "fall speed": 1.5,
+        "air speed": 1.208,
+        "initial dash": 1.936,
+        "theme": "#ff4026"
+      },
+      "Donkey Kong": {
+        "number": "02",
+        "weight": 127,
+        "run speed": 1.873,
+        "fall speed": 1.63,
+        "air speed": 1.208,
+        "initial dash": 2.09,
+        "theme": "#f9da4a"
+      },
+      "Link": {
+        "number": "03",
+        "weight": 104,
+        "run speed": 1.534,
+        "fall speed": 1.6,
+        "air speed": 0.924,
+        "initial dash": 1.98,
+        "theme": "#1c94c3"
+      },
+      "Samus": {
+        "number": "04",
+        "weight": 108,
+        "run speed": 1.654,
+        "fall speed": 1.33,
+        "air speed": 1.103,
+        "initial dash": 1.87,
+        "theme": "#353f56"
+      },
+      "Dark Samus": {
+        "number": "04ᵋ",
+        "weight": 108,
+        "run speed": 1.654,
+        "fall speed": 1.33,
+        "air speed": 1.103,
+        "initial dash": 1.87,
+        "theme": "#3d395e"
+      },
+      "Yoshi": {
+        "number": "05",
+        "weight": 104,
+        "run speed": 2.046,
+        "fall speed": 1.29,
+        "air speed": 1.344,
+        "initial dash": 1.98,
+        "theme": "#83cd65"
+      },
+      "Kirby": {
+        "number": "06",
+        "weight": 79,
+        "run speed": 1.727,
+        "fall speed": 1.23,
+        "air speed": 0.84,
+        "initial dash": 1.9,
+        "theme": "#fed6e3"
+      },
+      "Fox": {
+        "number": "07",
+        "weight": 77,
+        "run speed": 2.402,
+        "fall speed": 2.1,
+        "air speed": 1.11,
+        "initial dash": 2.09,
+        "theme": "#307cdf"
+      },
+      "Pikachu": {
+        "number": "08",
+        "weight": 79,
+        "run speed": 2.039,
+        "fall speed": 1.55,
+        "air speed": 0.957,
+        "initial dash": 1.98,
+        "theme": "#ffb912"
+      },
+      "Luigi": {
+        "number": "09",
+        "weight": 97,
+        "run speed": 1.65,
+        "fall speed": 1.32,
+        "air speed": 0.77,
+        "initial dash": 1.815,
+        "theme": "#5ea444"
+      },
+      "Ness": {
+        "number": "10",
+        "weight": 94,
+        "run speed": 1.609,
+        "fall speed": 1.31,
+        "air speed": 1.007,
+        "initial dash": 1.826,
+        "theme": "#de413d"
+      },
+      "Captain Falcon": {
+        "number": "11",
+        "weight": 104,
+        "run speed": 2.552,
+        "fall speed": 1.865,
+        "air speed": 1.218,
+        "initial dash": 1.98,
+        "theme": "#8e8adc"
+      },
+      "Jigglypuff": {
+        "number": "12",
+        "weight": 68,
+        "run speed": 1.271,
+        "fall speed": 0.98,
+        "air speed": 1.332,
+        "initial dash": 1.65,
+        "theme": "#f29bf6"
+      },
+      "Peach": {
+        "number": "13",
+        "weight": 89,
+        "run speed": 1.595,
+        "fall speed": 1.19,
+        "air speed": 1.029,
+        "initial dash": 1.826,
+        "theme": "#f5c9f0"
+      },
+      "Daisy": {
+        "number": "13ᵋ",
+        "weight": 89,
+        "run speed": 1.595,
+        "fall speed": 1.19,
+        "air speed": 1.029,
+        "initial dash": 1.826,
+        "theme": "#f0bb2c"
+      },
+      "Bowser": {
+        "number": "14",
+        "weight": 135,
+        "run speed": 1.971,
+        "fall speed": 1.77,
+        "air speed": 1.155,
+        "initial dash": 2.255,
+        "theme": "#44745e"
+      },
+      "Ice Climbers": {
+        "number": "15",
+        "weight": 92,
+        "run speed": 1.53,
+        "fall speed": 1.3,
+        "air speed": 0.83,
+        "initial dash": 1.68,
+        "theme": "#a0cafe"
+      },
+      "Sheik": {
+        "number": "16",
+        "weight": 78,
+        "run speed": 2.42,
+        "fall speed": 1.75,
+        "air speed": 1.155,
+        "initial dash": 2.178,
+        "theme": "#756fd0"
+      },
+      "Zelda": {
+        "number": "17",
+        "weight": 85,
+        "run speed": 1.43,
+        "fall speed": 1.35,
+        "air speed": 1.092,
+        "initial dash": 1.958,
+        "theme": "#fdeaa4"
+      },
+      "Dr Mario": {
+        "number": "18",
+        "weight": 98,
+        "run speed": 1.398,
+        "fall speed": 1.5,
+        "air speed": 0.924,
+        "initial dash": 1.936,
+        "theme": "#e86c6d"
+      },
+      "Pichu": {
+        "number": "19",
+        "weight": 62,
+        "run speed": 1.892,
+        "fall speed": 1.9,
+        "air speed": 1.029,
+        "initial dash": 1.98,
+        "theme": "#dedc1f"
+      },
+      "Falco": {
+        "number": "20",
+        "weight": 82,
+        "run speed": 1.619,
+        "fall speed": 1.8,
+        "air speed": 0.977,
+        "initial dash": 2.035,
+        "theme": "#69b0de"
+      },
+      "Marth": {
+        "number": "21",
+        "weight": 90,
+        "run speed": 1.964,
+        "fall speed": 1.58,
+        "air speed": 1.071,
+        "initial dash": 2.255,
+        "theme": "#5da8c8"
+      },
+      "Lucina": {
+        "number": "21ᵋ",
+        "weight": 90,
+        "run speed": 1.964,
+        "fall speed": 1.58,
+        "air speed": 1.071,
+        "initial dash": 2.255,
+        "theme": "#7ea6c7"
+      },
+      "Young Link": {
+        "number": "22",
+        "weight": 88,
+        "run speed": 1.749,
+        "fall speed": 1.8,
+        "air speed": 0.966,
+        "initial dash": 2.09,
+        "theme": "#a5d160"
+      },
+      "Ganondorf": {
+        "number": "23",
+        "weight": 118,
+        "run speed": 1.34,
+        "fall speed": 1.65,
+        "air speed": 0.83,
+        "initial dash": 1.87,
+        "theme": "#7974a4"
+      },
+      "Mewtwo": {
+        "number": "24",
+        "weight": 79,
+        "run speed": 2.255,
+        "fall speed": 1.55,
+        "air speed": 1.313,
+        "initial dash": 2.255,
+        "theme": "#927bc5"
+      },
+      "Roy": {
+        "number": "25",
+        "weight": 95,
+        "run speed": 2.145,
+        "fall speed": 1.8,
+        "air speed": 1.302,
+        "initial dash": 2.2,
+        "theme": "#74b65b"
+      },
+      "Chrom": {
+        "number": "25ᵋ",
+        "weight": 95,
+        "run speed": 2.145,
+        "fall speed": 1.8,
+        "air speed": 1.302,
+        "initial dash": 2.2,
+        "theme": "#b4b4cf"
+      },
+      "Mr. Game & Watch": {
+        "number": "26",
+        "weight": 75,
+        "run speed": 1.679,
+        "fall speed": 1.24,
+        "air speed": 1.176,
+        "initial dash": 1.98,
+        "theme": "#a4a190"
+      },
+      "Meta Knight": {
+        "number": "27",
+        "weight": 80,
+        "run speed": 2.09,
+        "fall speed": 1.66,
+        "air speed": 1.04,
+        "initial dash": 2.211,
+        "theme": "#5367b0"
+      },
+      "Pit": {
+        "number": "28",
+        "weight": 96,
+        "run speed": 1.828,
+        "fall speed": 1.48,
+        "air speed": 0.935,
+        "initial dash": 2.09,
+        "theme": "#acdafa"
+      },
+      "Dark Pit": {
+        "number": "28ᵋ",
+        "weight": 96,
+        "run speed": 1.828,
+        "fall speed": 1.48,
+        "air speed": 0.935,
+        "initial dash": 2.09,
+        "theme": "#875cbe"
+      },
+      "Zero Suit Samus": {
+        "number": "29",
+        "weight": 80,
+        "run speed": 2.31,
+        "fall speed": 1.7,
+        "air speed": 1.26,
+        "initial dash": 2.42,
+        "theme": "#205ba4"
+      },
+      "Wario": {
+        "number": "30",
+        "weight": 107,
+        "run speed": 1.65,
+        "fall speed": 1.61,
+        "air speed": 1.271,
+        "initial dash": 1.837,
+        "theme": "#fee71f"
+      },
+      "Snake": {
+        "number": "31",
+        "weight": 106,
+        "run speed": 1.595,
+        "fall speed": 1.73,
+        "air speed": 0.987,
+        "initial dash": 1.76,
+        "theme": "#658198"
+      },
+      "Ike": {
+        "number": "32",
+        "weight": 107,
+        "run speed": 1.507,
+        "fall speed": 1.65,
+        "air speed": 1.134,
+        "initial dash": 1.815,
+        "theme": "#b64f3e"
+      },
+      "Squirtle": {
+        "number": "33",
+        "weight": 75,
+        "run speed": 1.76,
+        "fall speed": 1.35,
+        "air speed": 1.01,
+        "initial dash": 1.936,
+        "theme": "#69b0de"
+      },
+      "Ivysaur": {
+        "number": "34",
+        "weight": 96,
+        "run speed": 1.595,
+        "fall speed": 1.38,
+        "air speed": 0.998,
+        "initial dash": 1.903,
+        "theme": "#83cd65"
+      },
+      "Charizard": {
+        "number": "35",
+        "weight": 116,
+        "run speed": 2.2,
+        "fall speed": 1.52,
+        "air speed": 1.103,
+        "initial dash": 2.288,
+        "theme": "#ffc004"
+      },
+      "Diddy Kong": {
+        "number": "36",
+        "weight": 90,
+        "run speed": 2.006,
+        "fall speed": 1.75,
+        "air speed": 0.924,
+        "initial dash": 2.09,
+        "theme": "#e05a52"
+      },
+      "Lucas": {
+        "number": "37",
+        "weight": 94,
+        "run speed": 1.65,
+        "fall speed": 1.37,
+        "air speed": 1.155,
+        "initial dash": 1.815,
+        "theme": "#e06833"
+      },
+      "Sonic": {
+        "number": "38",
+        "weight": 86,
+        "run speed": 3.85,
+        "fall speed": 1.65,
+        "air speed": 1.208,
+        "initial dash": 2.31,
+        "theme": "#659deb"
+      },
+      "King Dedede": {
+        "number": "39",
+        "weight": 127,
+        "run speed": 1.496,
+        "fall speed": 1.95,
+        "air speed": 0.735,
+        "initial dash": 1.815,
+        "theme": "#fce87b"
+      },
+      "Olimar": {
+        "number": "40",
+        "weight": 79,
+        "run speed": 1.617,
+        "fall speed": 1.35,
+        "air speed": 0.861,
+        "initial dash": 1.606,
+        "theme": "#ccefb0"
+      },
+      "Lucario": {
+        "number": "41",
+        "weight": 92,
+        "run speed": 1.705,
+        "fall speed": 1.68,
+        "air speed": 1.281,
+        "initial dash": 2.255,
+        "theme": "#b8e3fc"
+      },
+      "R.O.B.": {
+        "number": "42",
+        "weight": 106,
+        "run speed": 1.725,
+        "fall speed": 1.6,
+        "air speed": 1.134,
+        "initial dash": 2.002,
+        "theme": "#b2b8bd"
+      },
+      "Toon Link": {
+        "number": "43",
+        "weight": 91,
+        "run speed": 1.906,
+        "fall speed": 1.38,
+        "air speed": 1.05,
+        "initial dash": 1.914,
+        "theme": "#8ce689"
+      },
+      "Wolf": {
+        "number": "44",
+        "weight": 92,
+        "run speed": 1.54,
+        "fall speed": 1.8,
+        "air speed": 1.281,
+        "initial dash": 2.09,
+        "theme": "#cccccc"
+      },
+      "Villager": {
+        "number": "45",
+        "weight": 92,
+        "run speed": 1.397,
+        "fall speed": 1.32,
+        "air speed": 0.987,
+        "initial dash": 1.815,
+        "theme": "#83a88e"
+      },
+      "Mega Man": {
+        "number": "46",
+        "weight": 102,
+        "run speed": 1.602,
+        "fall speed": 1.8,
+        "air speed": 1.155,
+        "initial dash": 1.958,
+        "theme": "#86c1e0"
+      },
+      "Wii Fit Trainer": {
+        "number": "47",
+        "weight": 96,
+        "run speed": 1.866,
+        "fall speed": 1.3,
+        "air speed": 1.019,
+        "initial dash": 2.024,
+        "theme": "#99d481"
+      },
+      "Rosalina & Luma": {
+        "number": "48",
+        "weight": 82,
+        "run speed": 1.795,
+        "fall speed": 1.2,
+        "air speed": 1.05,
+        "initial dash": 2.035,
+        "theme": "#98d5cd"
+      },
+      "Little Mac": {
+        "number": "49",
+        "weight": 87,
+        "run speed": 2.464,
+        "fall speed": 1.95,
+        "air speed": 1.208,
+        "initial dash": 2.365,
+        "theme": "#5d8f72"
+      },
+      "Greninja": {
+        "number": "50",
+        "weight": 88,
+        "run speed": 2.288,
+        "fall speed": 1.85,
+        "air speed": 1.239,
+        "initial dash": 2.178,
+        "theme": "#5673a5"
+      },
+      "Mii Brawler": {
+        "number": "51",
+        "weight": 94,
+        "run speed": 1.92,
+        "fall speed": 1.92,
+        "air speed": 1.15,
+        "initial dash": 1.87,
+        "theme": "#d0504d"
+      },
+      "Mii Gunner": {
+        "number": "53",
+        "weight": 104,
+        "run speed": 1.37,
+        "fall speed": 1.45,
+        "air speed": 0.93,
+        "initial dash": 1.63,
+        "theme": "#f0bb2c"
+      },
+      "Mii Swordfighter": {
+        "number": "52",
+        "weight": 100,
+        "run speed": 1.58,
+        "fall speed": 1.55,
+        "air speed": 1.17,
+        "initial dash": 1.74,
+        "theme": "#5dc1e6"
+      },
+      "Palutena": {
+        "number": "54",
+        "weight": 91,
+        "run speed": 2.077,
+        "fall speed": 1.55,
+        "air speed": 1,
+        "initial dash": 2.035,
+        "theme": "#91e5c1"
+      },
+      "Pac Man": {
+        "number": "55",
+        "weight": 95,
+        "run speed": 1.672,
+        "fall speed": 1.35,
+        "air speed": 1.092,
+        "initial dash": 1.87,
+        "theme": "#fcb541"
+      },
+      "Robin": {
+        "number": "56",
+        "weight": 95,
+        "run speed": 1.265,
+        "fall speed": 1.5,
+        "air speed": 1.05,
+        "initial dash": 1.815,
+        "theme": "#c387d9"
+      },
+      "Shulk": {
+        "number": "57",
+        "weight": 97,
+        "run speed": 1.672,
+        "fall speed": 1.58,
+        "air speed": 1.113,
+        "initial dash": 1.87,
+        "theme": "#d5647a"
+      },
+      "Bowser Jr.": {
+        "number": "58",
+        "weight": 108,
+        "run speed": 1.566,
+        "fall speed": 1.65,
+        "air speed": 1.134,
+        "initial dash": 1.76,
+        "theme": "#59bf38"
+      },
+      "Duck Hunt": {
+        "number": "59",
+        "weight": 86,
+        "run speed": 1.793,
+        "fall speed": 1.65,
+        "air speed": 1.155,
+        "initial dash": 1.76,
+        "theme": "#8c5d3a"
+      },
+      "Ryu": {
+        "number": "60",
+        "weight": 103,
+        "run speed": 1.6,
+        "fall speed": 1.6,
+        "air speed": 1.12,
+        "initial dash": 1.76,
+        "theme": "#d0504d"
+      },
+      "Ken": {
+        "number": "60ᵋ",
+        "weight": 103,
+        "run speed": 1.76,
+        "fall speed": 1.6,
+        "air speed": 1.12,
+        "initial dash": 1.936,
+        "theme": "#cdd7dc"
+      },
+      "Cloud": {
+        "number": "61",
+        "weight": 100,
+        "run speed": 2.167,
+        "fall speed": 1.68,
+        "air speed": 1.155,
+        "initial dash": 2.145,
+        "theme": "#419384"
+      },
+      "Corrin": {
+        "number": "62",
+        "weight": 98,
+        "run speed": 1.595,
+        "fall speed": 1.65,
+        "air speed": 1.019,
+        "initial dash": 1.892,
+        "theme": "#63a7c0"
+      },
+      "Bayonetta": {
+        "number": "63",
+        "weight": 81,
+        "run speed": 1.76,
+        "fall speed": 1.77,
+        "air speed": 1.019,
+        "initial dash": 1.936,
+        "theme": "#a5a1e0"
+      },
+      "Inkling": {
+        "number": "64",
+        "weight": 94,
+        "run speed": 1.925,
+        "fall speed": 1.58,
+        "air speed": 1.208,
+        "initial dash": 2.118,
+        "theme": "#f02d7d"
+      },
+      "Ridley": {
+        "number": "65",
+        "weight": 107,
+        "run speed": 2.2,
+        "fall speed": 1.78,
+        "air speed": 1.05,
+        "initial dash": 1.8,
+        "theme": "#71456f"
+      },
+      "Simon": {
+        "number": "66",
+        "weight": 107,
+        "run speed": 1.52,
+        "fall speed": 1.85,
+        "air speed": 0.94,
+        "initial dash": 1.73,
+        "theme": "#76150e"
+      },
+      "Richter": {
+        "number": "66ᵋ",
+        "weight": 107,
+        "run speed": 1.52,
+        "fall speed": 1.85,
+        "air speed": 0.94,
+        "initial dash": 1.73,
+        "theme": "#2a6db0"
+      },
+      "King K Rool": {
+        "number": "67",
+        "weight": 133,
+        "run speed": 1.485,
+        "fall speed": 1.7,
+        "air speed": 0.945,
+        "initial dash": 1.936,
+        "theme": "#65873b"
+      },
+      "Isabelle": {
+        "number": "68",
+        "weight": 88,
+        "run speed": 1.48,
+        "fall speed": 1.3,
+        "air speed": 1.02,
+        "initial dash": 1.815,
+        "theme": "#c4d37e"
+      },
+      "Incineroar": {
+        "number": "69",
+        "weight": 116,
+        "run speed": 1.18,
+        "fall speed": 1.76,
+        "air speed": 0.88,
+        "initial dash": 1.76,
+        "theme": "#ffd902"
+      },
+      "Piranha Plant": {
+        "number": "70",
+        "weight": 112,
+        "run speed": 1.72,
+        "fall speed": 1.95,
+        "air speed": 1,
+        "initial dash": 1.82,
+        "theme": "#00aa82"
+      },
+      "Joker": {
+        "number": "71",
+        "weight": 93,
+        "run speed": 2.06,
+        "fall speed": 1.63,
+        "air speed": 1.1,
+        "initial dash": 1.9,
+        "theme": "#b41201"
+      },
+      "Hero": {
+        "number": "72",
+        "weight": 101,
+        "run speed": 1.84,
+        "fall speed": 1.57,
+        "air speed": 1.01,
+        "initial dash": 1.88,
+        "theme": "#ccb3f4"
+      },
+      "Banjo & Kazooie": {
+        "number": "73",
+        "weight": 106,
+        "run speed": 2.18,
+        "fall speed": 1.76,
+        "air speed": 0.92,
+        "initial dash": 1.68,
+        "theme": "#fcdd76"
+      },
+      "Terry Bogard": {
+        "number": "74",
+        "weight": 108,
+        "run speed": 1.72,
+        "fall speed": 1.48,
+        "air speed": 0.95,
+        "initial dash": 1.65,
+        "theme": "#6eb5ff"
+      },
+      "Byleth": {
+        "number": "75",
+        "weight": 97,
+        "run speed": 1.43,
+        "fall speed": 1.6,
+        "air speed": 0.89,
+        "initial dash": 1.8,
+        "theme": "#cee0d4"
+      },
+      "Min Min": {
+        "number": "76",
+        "weight": 104,
+        "run speed": 1.55,
+        "fall speed": 1.5,
+        "air speed": 0.85,
+        "initial dash": 1.9,
+        "theme": "#ffff5a"
+      },
+      "Steve": {
+        "number": "77",
+        "weight": 92,
+        "run speed": 1.45,
+        "fall speed": 1.42,
+        "air speed": 0.86,
+        "initial dash": 1.45,
+        "theme": "#5abeff"
+      },
+      "Sephiroth": {
+        "number": "78",
+        "weight": 79,
+        "run speed": 1.86,
+        "fall speed": 1.84,
+        "air speed": 0.95,
+        "initial dash": 1.84,
+        "theme": "#374b4b"
+      },
+      "Pyra": {
+        "number": "79",
+        "weight": 98,
+        "run speed": 1.38,
+        "fall speed": 1.62,
+        "air speed": 1.1,
+        "initial dash": 1.69,
+        "theme": "#ff4026"
+      },
+      "Mythra": {
+        "number": "80",
+        "weight": 92,
+        "run speed": 2.41,
+        "fall speed": 1.87,
+        "air speed": 1.22,
+        "initial dash": 2.45,
+        "theme": "#69e6c3"
+      },
+      "Kazuya": {
+        "number": "81",
+        "weight": 113,
+        "run speed": 1.55,
+        "fall speed": 1.7,
+        "air speed": 0.89,
+        "initial dash": 1.58,
+        "theme": "#a52319"
+      },
+      "Sora": {
+        "number": "82",
+        "weight": 85,
+        "run speed": 1.58,
+        "fall speed": 1.44,
+        "air speed": 0.96,
+        "initial dash": 1.78,
+        "theme": "#f9f9f9"
+      }
+    },
+    "Players": {}
+  }
+}

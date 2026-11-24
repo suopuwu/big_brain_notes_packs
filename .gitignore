@@ -1,0 +1,7 @@
+.dart_tool/
+/build/
+/.smash_art/
+/.smash_hitboxes/
+.flutter-plugins-dependencies
+*.iml
+.idea/
